@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+
+# ML Model
+model.pkl
+
+# CSV datasets
+*.csv
+tasks_ml_dataset.csv
+
+# OS files
+.DS_Store
+
+*.log
+.env
